@@ -1,0 +1,6 @@
+
+*.DS_Store
+*.fd
+*.bin
+*.efi
+*.elf
